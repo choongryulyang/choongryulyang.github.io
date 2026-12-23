@@ -15,7 +15,7 @@
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
         integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
-    <link rel="stylesheet" href="assets/style-3.css?v=2">
+    <link rel="stylesheet" href="assets/style-3.css?v=3">
     <script src="https://kit.fontawesome.com/24e560167b.js" crossorigin="anonymous"></script>
     <!-- Prevent flash: apply saved theme before paint -->
     <script>
@@ -124,7 +124,7 @@
                 <!-- CV link -->
                 <div class="pt-4 menur"><a class="menulink2" target="_blank" href="cv/ChoongryulYang_CV.pdf"
                         onclick="gtag('event','Click',{'event_category': 'CV','event_action':'Click','event_label':'CV'})">
-                        <i class="fa-solid fa-file-pdf"></i> Curriculum Vitae (November 2026)</a></div>
+                        <i class="fa-solid fa-file-pdf"></i> Curriculum Vitae (December 2026)</a></div>
 
                 <!-- Profile icon links -->
                 <div class="sidebar-label">Profiles</div>
@@ -176,7 +176,54 @@
 
 
                  <p class="header pt-4" id="publications"><b>Publications</b></p>
+
                     <div class="py-1">
+                        <p class="paper my-2 pl-2">
+                            <span class="" style="color: var(--text-primary);">
+                                <b>What Can Measured Beliefs Tell Us About Monetary Non-Neutrality?</b>
+                            </span>
+                            <span class="badge-status badge-published">Conditionally Accepted</span>
+                            <br>
+                            <span class="conf pt-1"><span class="journal">
+                                <b><i>American Economic Review</i></b></span>, Conditionally Accepted.</span><br>
+
+                            with
+                            <a class="author" href="https://afrouzi.com/" target="_blank"
+                                onclick="gtag('event','Click',{'event_category': 'Coauthors','event_action':'Click','event_label':'Hassan'})">Hassan Afrouzi</a> and
+                            <a class="author" href="https://joelflynn.com/" target="_blank"
+                                onclick="gtag('event','Click',{'event_category': 'Coauthors','event_action':'Click','event_label':'Joel'})">Joel P. Flynn</a>
+                            <br>
+
+                            <a class="tag" href="research/afy_selection.pdf" target="_blank"
+                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY PDF'})">
+                                <i class="fa-regular fa-file"></i> pdf (Sep &rsquo;26)</a><span class="tagsep">|</span>
+                            <a class="checkbox" target="_blank"
+                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY Abstract'})">
+									<label for="AFY_selection"><i class="fa-solid fa-arrow-down-short-wide"></i> abstract </label></a><span class="tagsep">|</span>
+                            <i class="fa-solid fa-up-right-from-square"></i>
+                            <a class="tag" target="_blank"
+                                href="https://www.nber.org/papers/w32541"
+                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY NBER'})">
+                                [NBER WP]</a>
+                            <a class="tag" target="_blank"
+                                href="https://www.federalreserve.gov/econres/feds/what-can-measured-beliefs-tell-us-about-monetary-non-neutrality.htm"
+                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY FEDS'})">
+                                [FEDS WP]</a>
+                        </p>
+
+                        <input type="checkbox" id="AFY_selection" />
+                        <p style="font-size: 11.5pt; color: var(--text-secondary);">
+                            This paper studies how to use microeconomic data on beliefs and prices to identify the relative contributions of pricing and information frictions to monetary non-neutrality. In a canonical general equilibrium model with both pricing frictions and information acquisition, we analytically characterize how these frictions contribute to non-neutrality. Exploiting this characterization, we show that data on the cross-sectional distributions of uncertainty and pricing durations are necessary and sufficient to identify non-neutrality. Implementing our approach in survey data, we find that: (i) information and pricing frictions are approximately equally important, and (ii) assuming exogenous information would overstate non-neutrality by approximately 60%.
+                            <br>
+                        </p>
+
+                    </div>
+
+
+
+
+
+                     <div class="py-1">
                         <p class="paper my-2 pl-2">
                             <span class="" style="color: var(--text-primary);">
                                 <b>Effects of Monetary Policy on Household Expectations: The Role of Homeownership</b>
@@ -514,53 +561,6 @@
                         <p style="font-size: 11.5pt; color: var(--text-secondary);">
                             Since 2000, the U.S. labor share and job reallocation rate have both fallen. We document a concurrent rise in establishment inaction and a shift toward smaller employment adjustments. Industry-level data across U.S. states show a positive association between reallocation and payroll shares, with larger increases in establishment inaction accompanying larger declines in both. A general equilibrium model of heterogeneous firms with fixed, kinked, and quadratic adjustment costs provides a common explanation. Higher costs lower establishment value and, through free entry, reduce the equilibrium wage relative to output per worker. Across two targeting exercises, rising costs account for 24&ndash;37% of the labor-share decline without targeting it, while generating increased inaction and a larger share of small employment adjustments.
                         <br>
-                        </p>
-
-                    </div>
-
-
-
-
-
-                    <div class="py-1">
-                        <p class="paper my-2 pl-2">
-                            <span class="" style="color: var(--text-primary);">
-                                <b>What Can Measured Beliefs Tell Us About Monetary Non-Neutrality?</b>
-                            </span>
-                            <!-- <span class="badge-status badge-rr">R&R at AER</span> -->
-                            <span class="badge-status badge-wp">Working Paper</span>
-                            <br>
-                            with
-                            <a class="author" href="https://afrouzi.com/" target="_blank"
-                                onclick="gtag('event','Click',{'event_category': 'Coauthors','event_action':'Click','event_label':'Hassan'})">Hassan Afrouzi</a> and
-                            <a class="author" href="https://joelflynn.com/" target="_blank"
-                                onclick="gtag('event','Click',{'event_category': 'Coauthors','event_action':'Click','event_label':'Joel'})">Joel P. Flynn</a>
-                            <br>
-
-                            Revised and resubmitted at <i><b>American Economic Review</b></i>
-                            <br>
-
-                            <a class="tag" href="research/afy_selection.pdf" target="_blank"
-                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY PDF'})">
-                                <i class="fa-regular fa-file"></i> pdf (Sep &rsquo;26)</a><span class="tagsep">|</span>
-                            <a class="checkbox" target="_blank"
-                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY Abstract'})">
-									<label for="AFY_selection"><i class="fa-solid fa-arrow-down-short-wide"></i> abstract </label></a><span class="tagsep">|</span>
-                            <i class="fa-solid fa-up-right-from-square"></i>
-                            <a class="tag" target="_blank"
-                                href="https://www.nber.org/papers/w32541"
-                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY NBER'})">
-                                [NBER WP]</a>
-                            <a class="tag" target="_blank"
-                                href="https://www.federalreserve.gov/econres/feds/what-can-measured-beliefs-tell-us-about-monetary-non-neutrality.htm"
-                                onclick="gtag('event','Click',{'event_category': 'AFY','event_action':'Click','event_label':'AFY FEDS'})">
-                                [FEDS WP]</a>
-                        </p>
-
-                        <input type="checkbox" id="AFY_selection" />
-                        <p style="font-size: 11.5pt; color: var(--text-secondary);">
-                            This paper studies how to use microeconomic data on beliefs and prices to identify the relative contributions of pricing and information frictions to monetary non-neutrality. In a canonical general equilibrium model with both pricing frictions and information acquisition, we analytically characterize how these frictions contribute to non-neutrality. Exploiting this characterization, we show that data on the cross-sectional distributions of uncertainty and pricing durations are necessary and sufficient to identify non-neutrality. Implementing our approach in survey data, we find that: (i) information and pricing frictions are approximately equally important, and (ii) assuming exogenous information would overstate non-neutrality by approximately 60%.
-                            <br>
                         </p>
 
                     </div>

@@ -178,6 +178,9 @@ a:hover {
 .journal:hover {
     color: var(--journal-hover);
 }
+span.journal:hover {
+    color: var(--journal-color);
+}
 
 .author {
     font-weight: 500;
